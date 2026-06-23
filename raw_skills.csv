@@ -1,0 +1,26 @@
+job_role,skills
+Data Scientist,python machine_learning deep_learning statistics sql data_analysis pandas numpy scikit_learn tensorflow visualization
+Machine Learning Engineer,python tensorflow pytorch deep_learning neural_networks algorithms data_pipelines mlops cloud model_deployment
+Data Analyst,sql excel python data_analysis visualization tableau power_bi statistics reporting dashboards
+Backend Developer,python java sql apis rest databases docker git backend server nodejs
+Frontend Developer,html css javascript react nodejs typescript ui_ux design responsive_design git
+Full Stack Developer,html css javascript react nodejs python sql docker git apis rest backend frontend
+DevOps Engineer,aws docker kubernetes ci_cd linux bash cloud automation git terraform jenkins
+Cloud Architect,aws azure gcp cloud docker kubernetes terraform infrastructure networking devops
+Cybersecurity Analyst,networking firewalls linux security ethical_hacking encryption protocols risk_assessment pen_testing
+AI Research Scientist,python pytorch tensorflow deep_learning mathematics algorithms nlp computer_vision research papers
+NLP Engineer,python nlp transformers bert gpt huggingface text_processing linguistics deep_learning pytorch
+Computer Vision Engineer,python opencv tensorflow pytorch image_processing deep_learning cnn gpu algorithms
+Robotics Engineer,python c++ ros algorithms control_systems embedded sensors kinematics automation
+Embedded Systems Engineer,c c++ microcontrollers hardware protocols embedded real_time linux debugging
+Data Engineer,python sql spark hadoop etl data_pipelines databases cloud kafka airflow aws
+Business Intelligence Developer,sql tableau power_bi excel reporting data_analysis dashboards etl visualization
+Mobile Developer,android ios swift kotlin java react_native flutter mobile ui git
+Game Developer,unity c# c++ opengl game_design 3d_modeling physics algorithms graphics
+Blockchain Developer,solidity ethereum web3 smart_contracts cryptography javascript python distributed
+Quantitative Analyst,python r mathematics statistics financial_modeling algorithms optimization data_analysis
+Site Reliability Engineer,python linux bash monitoring kubernetes docker cloud automation aws ci_cd
+AR/VR Developer,unity c# opengl 3d_modeling spatial_computing python graphics gpu simulation
+Database Administrator,sql mysql postgresql mongodb oracle databases performance_tuning backup security
+Systems Programmer,c c++ linux kernel assembly low_level performance algorithms embedded
+Product Manager,agile scrum project_management roadmap stakeholders analytics communication leadership tools
